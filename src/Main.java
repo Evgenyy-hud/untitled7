@@ -21,6 +21,9 @@ class Point {
         else return false;
     }
     double distance() {
+
+
+
         return Math.sqrt(x * x + y * y);
     }
     void print() {
